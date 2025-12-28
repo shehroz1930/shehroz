@@ -1,0 +1,8 @@
+{
+  "projects": {
+    "default": "vite-project-a367d",
+    "vite": "vite-project-a367d"
+  },
+  "targets": {},
+  "etags": {}
+}
